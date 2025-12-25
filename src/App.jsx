@@ -23,7 +23,7 @@ const App = () => {
       </h1>
       {
         (message) ?
-          <div> <h1>Welcome , User </h1></div> : <div className=''>
+          <div> <h1>Welcome, user </h1></div> : <div className=''>
             <form action="" onSubmit={handleSubmit}>
               <div>
 
